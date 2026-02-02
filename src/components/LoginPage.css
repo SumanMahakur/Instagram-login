@@ -1,0 +1,251 @@
+/* Layout */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem 4rem;
+}
+
+.login-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 350px;
+}
+
+/* Login card - white box */
+.login-card {
+  background: var(--ig-white);
+  border: 1px solid var(--ig-border);
+  border-radius: 8px;
+  padding: 2.5rem 2.5rem 1.5rem;
+  width: 100%;
+  margin-bottom: 0.625rem;
+}
+
+.login-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.instagram-wordmark {
+  margin: 0;
+  font-family: "Lobster", "Billabong", cursive;
+  font-size: 3.5rem;
+  font-weight: 400;
+  color: var(--ig-text);
+  letter-spacing: -0.5px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.login-input {
+  width: 100%;
+  padding: 0.5625rem 0.5rem 0.5625rem 0.625rem;
+  font-size: 0.75rem;
+  line-height: 1.125rem;
+  color: var(--ig-text);
+  background: var(--ig-bg);
+  border: 1px solid var(--ig-border);
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.login-input::placeholder {
+  color: var(--ig-text-secondary);
+}
+
+.login-input:focus {
+  border-color: var(--ig-text-secondary);
+}
+
+.login-button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: white;
+  background: var(--ig-button);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.login-button:hover {
+  background: var(--ig-link);
+}
+
+.login-button:active {
+  opacity: 0.9;
+}
+
+/* OR divider */
+.login-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0 1.125rem;
+}
+
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background: var(--ig-border);
+}
+
+.divider-text {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--ig-text-secondary);
+  text-transform: uppercase;
+}
+
+/* Facebook login */
+.facebook-login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ig-facebook);
+  text-decoration: none;
+  margin-bottom: 1rem;
+  transition: color 0.2s ease;
+}
+
+.facebook-login:hover {
+  color: #2d4373;
+}
+
+.facebook-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* Forgot password */
+.forgot-password {
+  display: block;
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--ig-link-active);
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+/* Sign up card */
+.signup-card {
+  background: var(--ig-white);
+  border: 1px solid var(--ig-border);
+  border-radius: 8px;
+  padding: 1.25rem 2.5rem;
+  width: 100%;
+  margin-bottom: 0.625rem;
+}
+
+.signup-text {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--ig-text);
+  text-align: center;
+}
+
+.signup-link {
+  color: var(--ig-link);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+/* Page footer */
+.login-footer {
+  margin-top: auto;
+  text-align: center;
+}
+
+.login-footer p {
+  margin: 0 0 1rem;
+  font-size: 0.875rem;
+  color: var(--ig-text);
+}
+
+.app-badges {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.app-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: #000;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  text-align: left;
+  transition: opacity 0.2s ease;
+}
+
+.app-badge:hover {
+  opacity: 0.85;
+  color: #fff;
+}
+
+.app-badge span {
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.app-badge.app-badge-microsoft span {
+  text-transform: none;
+}
+
+.store-icon {
+  width: 1.75rem;
+  height: 1.75rem;
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 450px) {
+  .login-page {
+    padding: 1rem 0.5rem 2rem;
+  }
+
+  .login-card {
+    padding: 1.5rem 1.5rem 1rem;
+    border: none;
+  }
+
+  .instagram-wordmark {
+    font-size: 2.75rem;
+  }
+
+  .signup-card {
+    padding: 1rem 1.5rem;
+    border: none;
+  }
+}
